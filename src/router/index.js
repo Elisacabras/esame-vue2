@@ -1,5 +1,10 @@
 import { createRouter, createWebHistory } from "vue-router";
 import HomeView from "../views/HomeView.vue";
+import ChiSiamoView from "../views/ChiSiamoView.vue";
+import OrecchiniView from "../views/OrecchiniView.vue";
+import CollaneView from "../views/CollaneView.vue";
+import AnelliView from "../views/AnelliView.vue";
+import ContattiView from "../views/ContattiView.vue";
 
 const routes = [
   {
@@ -8,13 +13,29 @@ const routes = [
     component: HomeView,
   },
   {
-    path: "/about",
-    name: "about",
-    // route level code-splitting
-    // this generates a separate chunk (about.[hash].js) for this route
-    // which is lazy-loaded when the route is visited.
-    component: () =>
-      import(/* webpackChunkName: "about" */ "../views/AboutView.vue"),
+    path: "/chisiamo",
+    name: "chisiamo",
+    component: ChiSiamoView,
+  },
+  {
+    path: "/orecchini",
+    name: "orecchini",
+    component: OrecchiniView,
+  },
+  {
+    path: "/collane",
+    name: "collane",
+    component: CollaneView,
+  },
+  {
+    path: "/anelli",
+    name: "anelli",
+    component: AnelliView,
+  },
+  {
+    path: "/contatti",
+    name: "contatti",
+    component: ContattiView,
   },
 ];
 

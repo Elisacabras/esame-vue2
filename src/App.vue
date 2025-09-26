@@ -1,10 +1,22 @@
 <template>
-  <nav>
-    <router-link to="/">Home</router-link> |
-    <router-link to="/about">About</router-link>
-  </nav>
+  <AppNavbar />
   <router-view />
+
+  <AppFooter />
 </template>
+
+<script setup>
+import AppFooter from "@/components/AppFooter.vue";
+import AppNavbar from "@/components/AppNavbar.vue";
+</script>
+
+<style>
+/* Stili globali App.vue */
+nav {
+  padding: 1rem;
+  background-color: #fde9e2;
+}
+</style>
 
 <style>
 #app {
